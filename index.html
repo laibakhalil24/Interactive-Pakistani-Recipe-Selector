@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pakistani Recipes</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🇵🇰 Pakistani Recipes</h1>
+
+        <p>Select an ingredient to find recipes that contain it.</p>
+
+        <label for="ingredient">Choose an ingredient:</label>
+
+        <select id="ingredient" onchange="showRecipes()">
+            <option value="">-- Select Ingredient --</option>
+            <option value="chicken">Chicken</option>
+            <option value="rice">Basmati Rice</option>
+            <option value="potato">Potatoes</option>
+            <option value="tomato">Tomato</option>
+            <option value="onion">Onion</option>
+            <option value="yogurt">Yogurt</option>
+            <option value="green chili">Green Chilies</option>
+            <option value="ginger">Ginger</option>
+            <option value="cumin">Cumin</option>
+        </select>
+
+        <div id="recipes"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
